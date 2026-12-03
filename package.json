@@ -1,0 +1,17 @@
+{
+  "name": "board-mass-lab",
+  "version": "1.0.0",
+  "description": "Find the center of a lamp board",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/centroid": "7.5.1",
+    "@turf/convex": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1",
+    "@turf/meta": "7.5.1"
+  }
+}
